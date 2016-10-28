@@ -1,7 +1,3 @@
-### Okay, so you want to contribute
-
-Here's how:
-
 1. Fork the repository.
 2. Add files following the structure (see below).
 3. Make a PR.
