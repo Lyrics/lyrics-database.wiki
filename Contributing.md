@@ -19,3 +19,9 @@ X
 Y
 Z
 ```
+
+### What if ... ?
+
+> There's a forward slash in album/artist/song name
+
+Use this Unicode symbol instead: `∕`
