@@ -25,3 +25,7 @@ Z
 > There's a forward slash in album/artist/song name
 
 Use this Unicode symbol instead: `∕`
+
+> Some part of the song can not be heard properly
+
+Searching for lives or covers sometimes helps. Putting in your best guess is preferable over using a placeholder.
