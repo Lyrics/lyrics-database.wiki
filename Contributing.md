@@ -1,7 +1,6 @@
 1. Fork the repository.
 2. Add files following the structure (see below).
 3. Make a PR.
-4. Wait for some good karma.
 
 Alternatively, you could open an issue if it's a song request or a small fix.
 
@@ -28,4 +27,5 @@ Use this Unicode symbol instead: `∕`
 
 > Some part of the song can not be heard properly
 
-Searching for lives or covers sometimes helps. Putting in your best guess is preferable over using a placeholder.
+Searching for lives or covers sometimes helps.  
+Putting in your best guess is preferable over using a placeholder.
