@@ -29,3 +29,7 @@ Use this Unicode symbol instead: `∕`
 
 Searching for lives or covers sometimes helps.  
 Putting in your best guess is preferable over using a placeholder.
+
+> My hands are itching to put in things like "x3" and "Chorus:"
+
+Don't do it.
