@@ -30,6 +30,6 @@ Use this Unicode symbol instead: `∕`
 Searching for lives or covers sometimes helps.  
 Putting in your best guess is preferable over using a placeholder.
 
-> My hands are itching to put in things like "x3" and "Chorus:"
+> I want to save the trees and use things like "Repeat x3" and "Chorus:"
 
-Don't do it.
+Don't do it. That's not how you save trees.
