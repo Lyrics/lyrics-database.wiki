@@ -32,7 +32,8 @@ Putting in your best guess is preferable over using a placeholder.
 
 > I want to save trees and use things like "Repeat x3" and "Chorus:"
 
-Don't do it. That's not how you save trees.
+Don't do it.  
+That's not how you save trees.
 
 > I'm not sure who to trust when it comes to song/artist/album names
 
