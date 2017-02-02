@@ -36,5 +36,5 @@ Don't do it. That's not how you save trees.
 
 > I'm not sure who to trust when it comes to song/artist/album names
 
-I found discogs.com and Amazon being almost always correct and match meta-data on records.  
+Discogs.com and Amazon almost always match records' meta-data.  
 Wikipedia seems to be a little off when it comes to naming.
