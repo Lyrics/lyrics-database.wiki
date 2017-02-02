@@ -33,3 +33,8 @@ Putting in your best guess is preferable over using a placeholder.
 > I want to save trees and use things like "Repeat x3" and "Chorus:"
 
 Don't do it. That's not how you save trees.
+
+> I'm not sure who to trust when it comes down to song/artist/album names, it's all spelled differently everywhere!
+
+I found discogs.com and Amazon being almost always correct and match meta-data on records.  
+Wikipedia seems to be a little off when it comes to naming.
