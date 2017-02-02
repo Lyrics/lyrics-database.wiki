@@ -34,7 +34,7 @@ Putting in your best guess is preferable over using a placeholder.
 
 Don't do it. That's not how you save trees.
 
-> I'm not sure who to trust when it comes down to song/artist/album names, it's all spelled differently everywhere!
+> I'm not sure who to trust when it comes down to song/artist/album names
 
 I found discogs.com and Amazon being almost always correct and match meta-data on records.  
 Wikipedia seems to be a little off when it comes to naming.
