@@ -3,8 +3,6 @@
 Many artists don't have their lyrics available online in the correct form.  
 This project has started in an attempt to resolve this issue through obtaining and publishing lyrics by reaching out to the original authors.
 
-Advantages of a database over lyrics websites: quality lyrics, the amount of contributors is virtually unlimited, good motivation.
-
 
 ### Legal
 
