@@ -27,7 +27,7 @@ Use this Unicode symbol instead: `∕`
 
 > Some part of the song can not be heard properly
 
-Searching for lives or covers sometimes helps.  
+Searching for lives or covers sometimes can help.  
 Putting in your best guess is preferable over using a placeholder.
 
 > I want to save trees and use things like "Repeat x3" and "Chorus:"
