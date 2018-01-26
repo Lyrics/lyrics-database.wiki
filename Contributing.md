@@ -38,4 +38,4 @@ That's not how you save trees.
 > I'm not sure who to trust when it comes to song/artist/album names
  
 Popular websites such as Wikipedia may be a little off when it comes to naming.  
-MusciBrainz (https://musicbrainz.org) happens to be extremely useful in such cases.
+MusicBrainz (https://musicbrainz.org) happens to be extremely useful in such cases.
