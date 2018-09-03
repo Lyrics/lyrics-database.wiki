@@ -39,3 +39,7 @@ That's not how you save trees.
  
 Popular websites such as Wikipedia may be a little off when it comes to naming.  
 MusicBrainz (https://musicbrainz.org) happens to be extremely useful in such cases.
+
+> Lyrics in the music video differ from the album version
+ 
+Stick to the album version. Video versions rarely hold extra lyrics, they're generally just shortened versions.
