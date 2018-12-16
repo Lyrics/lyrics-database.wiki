@@ -2,7 +2,7 @@
 2. Add files following the structure (see below).
 3. Make a PR.
 
-Alternatively, you could open an issue if it's a song request or a small fix.
+Alternatively, please feel free to open an issue if it's a song or correction request.
 
 ### The database structure:
 
@@ -25,9 +25,9 @@ Z
 
 Use this Unicode symbol instead: `∕`
 
-> Some part of the song can not be heard properly
+> Some part of the song can't be heard properly
 
-Searching for lives or covers sometimes can help.  
+Searching for lives or covers sometimes helps.  
 Putting in your best guess is preferable over using a placeholder.
 
 > I want to save trees and use things like "Repeat x3" and "Chorus:"
@@ -42,4 +42,4 @@ MusicBrainz (https://musicbrainz.org) happens to be extremely useful in such cas
 
 > Lyrics in the music video differ from the album version
  
-Stick to the album version. Video versions rarely hold extra lyrics, they're generally just shortened versions.
+Stick to the album version. Video edits rarely hold extra lyrics, they're most of the time just shortened versions.
