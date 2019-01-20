@@ -19,7 +19,7 @@ Y
 Z
 ```
 
-### What if ... ?
+### FAQ
 
 #### There's a forward slash in album/artist/song name
 
@@ -43,3 +43,9 @@ MusicBrainz (https://musicbrainz.org) happens to be extremely useful in such cas
 #### Lyrics in the music video differ from the album version
  
 Stick to the album version. Video edits rarely hold extra lyrics, they're most of the time just shortened versions.
+
+#### The song is a single that does not belong to an album
+
+Use the song name as the album name.
+
+For example: Six Shooter by Coyote Kisses would end up being `C/Coyote Kisses/Six Shooter/Six Shooter`
