@@ -21,25 +21,25 @@ Z
 
 ### What if ... ?
 
-> There's a forward slash in album/artist/song name
+#### There's a forward slash in album/artist/song name
 
 Use this Unicode symbol instead: `∕`
 
-> Some part of the song can't be heard properly
+#### Some part of the song can't be heard properly
 
 Searching for lives or covers sometimes helps.  
 Putting in your best guess is preferable over using a placeholder.
 
-> I want to save trees and use things like "Repeat x3" and "Chorus:"
+#### I want to save trees and use things like "Repeat x3" and "Chorus:"
 
 Don't do it.  
 That's not how you save trees.
 
-> I'm not sure who to trust when it comes to song/artist/album names
+#### I'm not sure who to trust when it comes to song/artist/album names
  
 Popular websites such as Wikipedia may be a little off when it comes to naming.  
 MusicBrainz (https://musicbrainz.org) happens to be extremely useful in such cases.
 
-> Lyrics in the music video differ from the album version
+#### Lyrics in the music video differ from the album version
  
 Stick to the album version. Video edits rarely hold extra lyrics, they're most of the time just shortened versions.
