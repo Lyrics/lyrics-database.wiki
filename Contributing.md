@@ -46,6 +46,5 @@ Stick to the album version. Video edits rarely hold extra lyrics, they're most o
 
 #### The song is a single that does not belong to an album
 
-Use the song name as the album name.
-
-For example: Six Shooter by Coyote Kisses would end up being `C/Coyote Kisses/Six Shooter/Six Shooter`
+Use the song name as the album name.  
+For example, Six Shooter by Coyote Kisses would end up being `C/Coyote Kisses/Six Shooter/Six Shooter`
