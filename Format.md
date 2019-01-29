@@ -25,30 +25,48 @@ Metadata goes to the bottom of the song, under an arbitrary amount of underscore
 ## Possible metadata values
 
   * Language - Contains language code (how is this decided exactly, link people to some standard?), can be multiple. If there are multiple, generally put the language the song is mainly in first, but if you can't decide, don't sweat it, the order is not that important.  
-`Langauge en_US,  de_DE`
+```
+Langauge en_US,  de_DE
+```
 
   * Name - Song name  
-`Name  Runaway Train`
+```
+Name  Runaway Train
+```
 
   * Artist - Artist's name  
-`Artist  Oleander`
+```
+Artist  Oleander
+```
 
   * Album - Album name  
-`Album  Joyride`
+```
+Album  Joyride
+```
 
   * Track no - Track #  
-`Track no  11`
+```
+Track no  11
+```
 
   * Year - Year the song was released in  
-`Year  2003`
+```
+Year  2003
+```
   * MBID - MusicBrainz ID  
-`MBID  29f4ca0c-6e1e-4e1b-a850-983e542f7e5a`
+```
+MBID  29f4ca0c-6e1e-4e1b-a850-983e542f7e5a
+```
 
   * Written by - Artists who wrote the song  
-`Written by  Douglas James Eldridge,  Richard C. Ivanisevich,  Thomas Allan Flowers`
+```
+Written by  Douglas James Eldridge,  Richard C. Ivanisevich,  Thomas Allan Flowers
+```
 
   * Copyright - Who currently owns the copyright to the song  
-`Copyright  Universal Music Publishing Group`
+```
+Copyright  Universal Music Publishing Group
+```
 
 # Example song
 ```
