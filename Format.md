@@ -26,7 +26,7 @@ Metadata goes to the bottom of the song, under an arbitrary amount of underscore
 
   * Language - Contains language code (how is this decided exactly, link people to some standard?), can be multiple. If there are multiple, generally put the language the song is mainly in first, but if you can't decide, don't sweat it, the order is not that important.  
 ```
-Langauge en_US,  de_DE
+Langauge  en_US,  de_DE
 ```
 
   * Name - Song name  
