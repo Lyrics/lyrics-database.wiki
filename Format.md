@@ -58,9 +58,9 @@ Year  2003
 MBID  29f4ca0c-6e1e-4e1b-a850-983e542f7e5a
 ```
 
-  * Written by - Artists who wrote the song  
+  * Original text by - Artists who wrote the song  
 ```
-Written by  Douglas James Eldridge,  Richard C. Ivanisevich,  Thomas Allan Flowers
+Original text by  Douglas James Eldridge,  Richard C. Ivanisevich,  Thomas Allan Flowers
 ```
 
   * Copyright - Who currently owns the copyright to the song  
@@ -97,6 +97,7 @@ She said,
 Baby put your hands up."
 Yeah.
 
-____________________________
+
+_______________
 Language  en_US
 ```
