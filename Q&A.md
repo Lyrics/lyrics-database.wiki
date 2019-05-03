@@ -38,3 +38,6 @@ Yes. As a matter of fact, we already [do](https://lyrics.github.io). No ads, no 
 no clipboard injections, no malware or heart-breaking censorship.
 GitHub itself can serve as a good search platform for the database.
 Cloning the repository to your filesystem and browsing it the old-fashioned way is another option.
+
+### Do you censor things in here?
+No.
