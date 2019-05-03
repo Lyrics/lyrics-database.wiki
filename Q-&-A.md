@@ -5,8 +5,8 @@ Not quite. Think of it as a fan sourced tribute to music with words. Nothing but
 Improve the overall quality of lyrics available on the Internet.
 
 ### Is there a website that uses this database?
-There is, it can be found here: https://lyrics.github.io. No ads, no ugly miniscule fonts,
-no clipboard injections, no malware or heart-breaking censorship, just lyrics.
+There is, it can be found here: https://lyrics.github.io. It has no ads, no ugly miniscule fonts,
+no clipboard injections, no malware, no analytics or heart-breaking censorship, just lyrics.
 
 ### What makes you think your database is not going to end up being exactly like all the others?
 Git lets many users with various music tastes contribute and correct texts of their favorite songs. Also, money is not involved here, it's a hobby project driven in its entirety by admiration of music and poetry. Lyrics websites are generally maintained by a handful of people, and they tend to strive toward quantity rather than quality (more content equals higher position within search engines, equals bigger ad revenue). Ideally there will be lots and lots of contributors from all around the world, which should result in this project one day becoming the most multilingual lyrics resource available on the Internet.
