@@ -1,4 +1,4 @@
-Special thanks go to artists who have kindly shared their texts or helped in any other way to support this project.
+Special thanks go to artists who have kindly shared their texts or helped this project in any other way.
 
 Here they are:
  - Michael Arthur Holloway of Dead When I Found Her
