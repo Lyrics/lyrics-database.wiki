@@ -5,3 +5,5 @@ Here they are:
  - The Last Internationale
  - Luc Van Acker
  - Boy Harsher
+ - Jk47
+ - Sam HaiNe
