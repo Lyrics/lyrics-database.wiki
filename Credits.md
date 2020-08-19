@@ -1,9 +1,9 @@
 Special thanks go to artists who have kindly shared their texts or helped this project in any other way.
 
 Here they are:
- - Michael Arthur Holloway of Dead When I Found Her
- - The Last Internationale
- - Luc Van Acker
- - Boy Harsher
- - JK/47
- - Sam HaiNe
+ - Michael Arthur Holloway of Dead When I Found Her [[bandcamp](https://deadwhenifoundher.bandcamp.com/)]
+ - The Last Internationale [[website](https://www.tlinyc.com/)]
+ - Luc Van Acker [[website](http://www.lucvanacker.com/)]
+ - Boy Harsher [[website](https://boyharsher.com/)]
+ - JK/47 [[bandcamp](https://jaykay47.bandcamp.com/)]
+ - Sam HaiNe [[bandcamp](https://samhaine.bandcamp.com/)]
