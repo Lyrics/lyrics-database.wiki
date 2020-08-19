@@ -42,7 +42,7 @@ Popular websites such as Wikipedia may be a little off when it comes to naming.
 
 #### Lyrics in the music video differ from the album version
  
-Stick to the album version. Video edits rarely hold extra lyrics, they're most of the time just shortened versions.
+Stick to the album version. Video edits rarely hold extra lyrics, they're most of the time just shortened versions. If feels necessary they can be put into the `video-versions/` directory, tagged with metadata key `Variant` set to `Video Version`.
 
 #### The song is a single that does not belong to an album
 
