@@ -5,5 +5,5 @@ Here they are:
  - The Last Internationale [[website](https://www.tlinyc.com/)]
  - Luc Van Acker [[website](http://www.lucvanacker.com/)]
  - Boy Harsher [[website](https://boyharsher.com/)]
- - JK/47 [[bandcamp](https://jaykay47.bandcamp.com/)]
+ - Jean Paul Hare of JK/47 [[bandcamp](https://jaykay47.bandcamp.com/)]
  - Sam HaiNe [[bandcamp](https://samhaine.bandcamp.com/)]
