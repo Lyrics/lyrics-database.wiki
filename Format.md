@@ -26,7 +26,7 @@ Metadata goes to the bottom of the song, under an arbitrary amount of underscore
 
   * Language - Contains language code (how is this decided exactly, link people to some standard?), can be multiple. If there are multiple, generally put the language the song is mainly in first, but if you can't decide, don't sweat it, the order is not that important.  
 ```
-Langauge  en_US,  de_DE
+Langauge  American English
 ```
 
   * Name - Song name  
@@ -53,9 +53,9 @@ Track no  11
 ```
 Year  2003
 ```
-  * MBID - MusicBrainz ID  
+  * Recording ID within musicbrainz database
 ```
-MBID  29f4ca0c-6e1e-4e1b-a850-983e542f7e5a
+MusicBrain ID  29f4ca0c-6e1e-4e1b-a850-983e542f7e5a
 ```
 
   * Original text by - Artists who wrote the song  
@@ -63,9 +63,9 @@ MBID  29f4ca0c-6e1e-4e1b-a850-983e542f7e5a
 Original text by  Douglas James Eldridge,  Richard C. Ivanisevich,  Thomas Allan Flowers
 ```
 
-  * Copyright - Who currently owns the copyright to the song  
+  * Original text copyright - Who currently owns the copyright to the original text of the song  
 ```
-Copyright  Universal Music Publishing Group
+Original text copyright  Universal Music Publishing Group
 ```
 
 # Example song
@@ -98,6 +98,6 @@ Baby put your hands up."
 Yeah.
 
 
-_______________
-Language  en_US
+__________________________
+Language  American English
 ```
