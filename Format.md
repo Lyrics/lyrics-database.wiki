@@ -26,7 +26,7 @@ Metadata goes to the bottom of the song, under an arbitrary amount of underscore
 
   * Language - Contains language code (how is this decided exactly, link people to some standard?), can be multiple. If there are multiple, generally put the language the song is mainly in first, but if you can't decide, don't sweat it, the order is not that important.  
 ```
-Langauge  American English
+Language  American English
 ```
 
   * Name - Song name  
@@ -53,9 +53,9 @@ Track no  11
 ```
 Year  2003
 ```
-  * Recording ID within musicbrainz database
+  * Recording ID in MusicBrainz database
 ```
-MusicBrain ID  29f4ca0c-6e1e-4e1b-a850-983e542f7e5a
+MusicBrainz ID  29f4ca0c-6e1e-4e1b-a850-983e542f7e5a
 ```
 
   * Original text by - Artists who wrote the song  
